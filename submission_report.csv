@@ -1,0 +1,3 @@
+URL,Name,Email,Field_Status,Result
+https://shopsmartnightstands.com/,Jane Doe,jane.doe.test@example.com,N/A (Skipped),ERROR_WEBSITE_UNREACHABLE
+https://dreamtrend.my/,Jane Doe,jane.doe.test@example.com,NAME: FILLED; EMAIL: FILLED; CONTACT_NO: FILLED; CONTENT: FILLED,FAILED_CAPTCHA_OR_VALIDATION
